@@ -8,4 +8,4 @@ database_name = "study-bot-db"
 database_id = "<YOUR_D1_DATABASE_ID>"
 
 [triggers]
-crons = ["* * * * *", "0 6 * * *", "0 15 * * 0"]
+crons = ["* * * * *", "0 6 * * *", "0 15 * * SUN"]

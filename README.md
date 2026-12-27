@@ -85,7 +85,7 @@ Configured in `wrangler.toml`:
 
 - `* * * * *` — process pending DM inbox messages (25s debounce)
 - `0 6 * * *` — daily morning digest (overdue & due within 3 days)
-- `0 15 * * 0` — Sunday weekly digest
+- `0 15 * * SUN` — Sunday weekly digest
 
 ## Bot Commands (DM only, auth-gated by `ALLOWED_USER_ID`)
 
