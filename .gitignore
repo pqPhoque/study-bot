@@ -1,0 +1,5 @@
+.wrangler/
+.dev.vars
+wrangler.toml
+seed.sql
+node_modules/

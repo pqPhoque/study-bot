@@ -1,0 +1,11 @@
+name = "study-bot"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "study-bot-db"
+database_id = "<YOUR_D1_DATABASE_ID>"
+
+[triggers]
+crons = ["* * * * *", "0 6 * * *", "0 15 * * 0"]
